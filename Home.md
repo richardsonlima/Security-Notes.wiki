@@ -2,7 +2,7 @@ Welcome to the Security-Notes wiki!
 
 ### Exploits
 
-[Fortigate Exploit - egregiousblunder 3.0.0.1 ] (https://github.com/richardsonlima/Security-Notes/wiki/OCS-Agent-Install)
+[Fortigate Exploit - egregiousblunder 3.0.0.1 ] (https://github.com/richardsonlima/Security-Notes/wiki/Fortigate-Exploit---egregiousblunder-3.0.0.1)
 
 ### License
 
